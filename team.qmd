@@ -1,0 +1,21 @@
+---
+pagetitle: "Our Team | Dr. Genomics"
+description: "Meet the Dr. Genomec team: founder, management and scientific officers."
+---
+
+```{r setup}
+source("R/helpers.R")
+team <- read_yaml("data/team.yml")
+```
+
+# Our Team
+
+Dr. Genomics is a scientific and data analytics agency offering multidisciplinary services. Edit members in `data/team.yml`.
+
+```{r cards, results='asis'}
+cat("<div class='grid'>")
+for (m in team) team_card(m)
+cat("</div>")
+```
+
+<p><a class="btn btn-teal" href="contact.qmd">Contact the team</a></p>

@@ -1,0 +1,86 @@
+---
+pagetitle: "Dr. Genomic | Dr. Genomics – Bioinformatics, Genomics & Data Analytics"
+description: "Transforming Biological Data into Scientific Discoveries. International research, bioinformatics, genomics, biostatistics and data analytics services."
+---
+
+```{r setup}
+source("R/helpers.R")
+```
+
+:::: hero
+<img src="assets/img/emblem.png" alt="Dr. Genomics emblem" class="hero-emblem"/>
+
+::: eyebrow
+GENOMICS LEARNING · SCIENCE · DATA · RESEARCH
+:::
+
+# Dr. Genomic
+
+<p class="tagline">
+
+Transforming Biological Data into Scientific Discoveries.<br><em>Where Genomics Meets Data Science.</em>
+
+</p>
+
+<a class="btn btn-teal" href="services.qmd">Explore Our Services</a> <a class="btn-ghost" href="contact.qmd">Contact Us</a>
+::::
+
+## Welcome to Dr. Genomic
+
+**Dr. Genomic,** is a scientific research and data analytics platform dedicated to professional solutions in bioinformatics, genomics, molecular biology, biostatistics, clinical research, statistical analysis, machine learning, and data visualization.
+
+We combine biological sciences, computational approaches, and advanced statistical methodologies to help researchers, students, healthcare professionals, and organizations transform complex datasets into meaningful scientific insights. Our goal is to make advanced scientific analysis **accessible, reliable, reproducible, and publication-ready**.
+
+::::: grid
+::: card2
+<i class="bi bi-bullseye big"></i>
+
+<h3>Our Mission</h3>
+
+<p>To bridge the gap between biological research and computational intelligence through accurate analysis, innovative solutions, and research-oriented services.</p>
+:::
+
+::: card2
+<i class="bi bi-eye big"></i>
+
+<h3>Our Vision</h3>
+
+<p>To become a trusted global partner for researchers, scientists, students, and organizations working at the intersection of life sciences and data science.</p>
+:::
+:::::
+
+## What we do
+
+::: grid
+<a class="card2" href="services.qmd#bioinformatics"><i class="bi bi-bezier2 big"></i>
+
+<h3>Genomics</h3>
+
+<p>NGS, variant calling, RNA-seq and more.</p>
+
+</a> <a class="card2" href="services.qmd#biostatistics"><i class="bi bi-activity big"></i>
+
+<h3>Biostatistics</h3>
+
+<p>Clinical and biomedical data analysis.</p>
+
+</a> <a class="card2" href="services.qmd#machine-learning"><i class="bi bi-cpu big"></i>
+
+<h3>Machine Learning</h3>
+
+<p>Predictive modelling for research data.</p>
+
+</a> <a class="card2" href="services.qmd#meal"><i class="bi bi-globe-europe-africa big"></i>
+
+<h3>MEAL & Humanitarian</h3>
+
+<p>Food security and survey analytics.</p>
+
+</a>
+:::
+
+<p style="text-align:center">
+
+<a class="btn btn-teal" href="services.qmd">View all 10 service categories</a>
+
+</p>

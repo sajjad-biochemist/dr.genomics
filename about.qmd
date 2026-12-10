@@ -1,0 +1,159 @@
+---
+pagetitle: "About Sajjad Ali – Founder & CEO, Dr. Genomics"
+description: "Sajjad Ali: biochemist, molecular biology researcher, bioinformatics and data analytics specialist."
+---
+
+```{r setup}
+source("R/helpers.R")
+```
+
+::::: grid
+::: {.card2 style="text-align:center"}
+<img src="assets/img/sajjad-ali.jpg" alt="Sajjad Ali, Founder and CEO of GenomeX Learning" class="avatar-img"/>
+
+<h2 style="border:0">
+
+Sajjad Ali
+
+</h2>
+
+<p><strong>Founder & CEO, Dr. Genomics</strong></p>
+
+<p>Biochemist \| Molecular Biology Researcher \| Bioinformatics & Data Analytics Specialist</p>
+:::
+
+::: {style="grid-column:span 2"}
+## Professional biography
+
+Sajjad Ali is a biochemist, molecular biology researcher, and data analytics specialist with an interdisciplinary background in biological sciences, genomics, computational biology, and statistical analysis.
+
+He holds a BS in Biochemistry from Hazara University, Mansehra, Pakistan. His professional experience includes molecular biology research, genetic disorder investigations, laboratory technology, teaching, bioinformatics, and research-oriented data analytics.
+
+He has contributed to research involving genetic skeletal disorders, including polydactyly and syndactyly, and has experience with molecular laboratory techniques and genomic research workflows.
+
+Beyond laboratory research, he has developed expertise in R programming, Python, SPSS, statistical modelling, machine learning, data visualization, and geospatial data analysis. He has also contributed to a Comprehensive Food Security and Livelihood Assessment through collaboration involving the World Food Programme (WFP), Bureau of Statistics Khyber Pakhtunkhwa, and University of Peshawar.
+
+As Founder and CEO of Dr. Genomics, he aims to connect biological research with computational intelligence and deliver accessible, high-quality analytical services to the international research community.
+:::
+:::::
+
+## Education
+
+- **BS Biochemistry** – Hazara University, Mansehra, Pakistan
+- Professional development in data analytics, artificial intelligence, Python, R, SQL, and statistical analysis
+
+## Professional experience
+
+| Position | Organization / Project |
+|------------------------------------|------------------------------------|
+| Founder & CEO | Dr. Genomics |
+| Research Assistant | Molecular Investigation of Genetic Skeletal Disorders, Hazara University |
+| Laboratory Technologist | Rahman Medical Center |
+| Data Lister / Team Lead | Comprehensive Food Security and Livelihood Assessment |
+| Data Analyst | Self-employed, Fiverr and local clients |
+| Lecturer | Rising Quran Online School |
+
+## Technical expertise
+
+:::::: grid
+::: card2
+<h3><i class="bi bi-eyedropper"></i> Biological & laboratory sciences</h3>
+
+<ul>
+
+<li>Molecular biology and genetics</li>
+
+<li>PCR and RT-PCR</li>
+
+<li>DNA extraction and purification</li>
+
+<li>Gel electrophoresis</li>
+
+<li>GeneXpert</li>
+
+<li>Clinical chemistry and hematology</li>
+
+<li>Quality control and laboratory safety</li>
+
+<li>Microscopy and spectrophotometry</li>
+
+<li>Immunology and serology</li>
+
+<li>Cytology and cytogenetics</li>
+
+</ul>
+:::
+
+::: card2
+<h3><i class="bi bi-code-slash"></i> Programming & analytics</h3>
+
+<ul>
+
+<li>R and RStudio</li>
+
+<li>Python</li>
+
+<li>SPSS</li>
+
+<li>SQL</li>
+
+<li>Microsoft Excel</li>
+
+<li>Power BI</li>
+
+<li>Statistical modelling</li>
+
+<li>Machine learning</li>
+
+<li>Data cleaning and transformation</li>
+
+<li>Data visualization</li>
+
+<li>Geospatial analysis</li>
+
+</ul>
+:::
+
+::: card2
+<h3><i class="bi bi-bezier2"></i> Bioinformatics</h3>
+
+<ul>
+
+<li>Next-Generation Sequencing (NGS)</li>
+
+<li>Genomic data analysis</li>
+
+<li>Sequence alignment</li>
+
+<li>Variant calling</li>
+
+<li>Genetic variant interpretation</li>
+
+<li>Genome analysis</li>
+
+<li>Computational biology</li>
+
+</ul>
+:::
+::::::
+
+## Teaching and academic background
+
+Teaching and academic support experience across: Biochemistry, Molecular Biology, Biology, Bioinformatics, Immunology, Biostatistics, Chemistry, Medical Biochemistry, Research Methodology, Cytology and Cytogenetics, and Toxicology and Forensic Serology.
+
+## Certifications & Continuous Learning {#certifications}
+
+Completed courses and training programmes. Each card links to the certificate PDF and its online verification page.
+
+```{r certs, results='asis'}
+certs <- read_yaml("data/certificates.yml")
+cat("<div class='grid'>")
+for (c in certs) cert_card(c)
+cat("</div>")
+```
+
+## Team
+
+Meet the Dr. Genomics team on the [Our Team page](team.qmd).
+
+<p><a class="btn btn-teal" href="portfolio.qmd">View portfolio & projects</a></p>

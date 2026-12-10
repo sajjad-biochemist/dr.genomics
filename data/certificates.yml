@@ -1,0 +1,126 @@
+- title: Data Analytics and Business Intelligence
+  issuer: DigiSkills Training Program (DSTP 3.0, Batch 01)
+  date: Issued 17 Dec 2025
+  id: MD95J3DMK
+  pdf: assets/certificates/data-analytics-and-business-intelligence.pdf
+  verify: https://digiskills.pk/verify
+- title: Artificial Intelligence Using Python
+  issuer: DigiSkills Training Program (DSTP 3.0, Batch 03)
+  date: Issued 20 Jul 2026
+  id: HWS5RXYMK
+  pdf: assets/certificates/artificial-intelligence-using-python.pdf
+  verify: https://digiskills.pk/verify
+- title: WordPress
+  issuer: DigiSkills Training Program (DSTP 3.0, Batch 02)
+  date: Issued 14 Mar 2026
+  id: 3Z7AJY5MK
+  pdf: assets/certificates/wordpress.pdf
+  verify: https://digiskills.pk/verify
+- title: Applied Data Analytics with Python and SQL
+  issuer: Edureka via Coursera
+  date: 14 Jun 2025
+  id: 6A0QFF74GFOI
+  pdf: assets/certificates/applied-data-analytics-with-python-and-sql.pdf
+  verify: https://coursera.org/verify/6A0QFF74GFOI
+- title: Python for Data Visualization and Analysis
+  issuer: Edureka via Coursera
+  date: 15 Jun 2025
+  id: HNYVRAOYM7WI
+  pdf: assets/certificates/python-for-data-visualization-and-analysis.pdf
+  verify: https://coursera.org/verify/HNYVRAOYM7WI
+- title: Bioinformatic Methods I
+  issuer: University of Toronto via Coursera
+  date: 14 Jun 2025
+  id: 73JEVVLCKYU0
+  pdf: assets/certificates/bioinformatic-methods-i.pdf
+  verify: https://coursera.org/verify/73JEVVLCKYU0
+- title: Bioinformatic Methods II
+  issuer: University of Toronto via Coursera
+  date: 19 Jun 2025
+  id: QVX2KBFP3JTL
+  pdf: assets/certificates/bioinformatic-methods-ii.pdf
+  verify: https://coursera.org/verify/QVX2KBFP3JTL
+- title: Data Visualization for Genome Biology
+  issuer: University of Toronto via Coursera
+  date: 15 Jun 2025
+  id: 9B9G3M39PHQW
+  pdf: assets/certificates/data-visualization-for-genome-biology.pdf
+  verify: https://coursera.org/verify/9B9G3M39PHQW
+- title: Researcher's guide to DNA sequencing data
+  issuer: Fred Hutchinson Cancer Center via Coursera
+  date: 12 Jun 2025
+  id: X8R0XXGCJ2OX
+  pdf: assets/certificates/researcher-s-guide-to-dna-sequencing-data.pdf
+  verify: https://coursera.org/verify/X8R0XXGCJ2OX
+- title: Researcher's guide to RNA sequencing data
+  issuer: Fred Hutchinson Cancer Center via Coursera
+  date: 12 Jun 2025
+  id: VSIJ85VAA706
+  pdf: assets/certificates/researcher-s-guide-to-rna-sequencing-data.pdf
+  verify: https://coursera.org/verify/VSIJ85VAA706
+- title: Researcher's guide to omic fundamentals
+  issuer: Fred Hutchinson Cancer Center via Coursera
+  date: 12 Jun 2025
+  id: R7HAP8RWZ22Z
+  pdf: assets/certificates/researcher-s-guide-to-omic-fundamentals.pdf
+  verify: https://coursera.org/verify/R7HAP8RWZ22Z
+- title: Introduction to Genomic Technologies
+  issuer: Johns Hopkins University via Coursera
+  date: 27 Dec 2024
+  id: JT546WCNRBX8
+  pdf: assets/certificates/introduction-to-genomic-technologies.pdf
+  verify: https://coursera.org/verify/JT546WCNRBX8
+- title: Python for Genomic Data Science
+  issuer: Johns Hopkins University via Coursera
+  date: 27 Jan 2025
+  id: TDUYC5VBFUOM
+  pdf: assets/certificates/python-for-genomic-data-science.pdf
+  verify: https://coursera.org/verify/TDUYC5VBFUOM
+- title: Introduction to Probability and Data with R
+  issuer: Duke University via Coursera
+  date: 11 May 2025
+  id: FLM2C8FS80BF
+  pdf: assets/certificates/introduction-to-probability-and-data-with-r.pdf
+  verify: https://coursera.org/verify/FLM2C8FS80BF
+- title: Inferential Statistics
+  issuer: Duke University via Coursera
+  date: 12 May 2025
+  id: AVBWJY9YAMIB
+  pdf: assets/certificates/inferential-statistics.pdf
+  verify: https://coursera.org/verify/AVBWJY9YAMIB
+- title: Linear Regression and Modeling
+  issuer: Duke University via Coursera
+  date: 12 May 2025
+  id: CTLK3MSQ6L8N
+  pdf: assets/certificates/linear-regression-and-modeling.pdf
+  verify: https://coursera.org/verify/CTLK3MSQ6L8N
+- title: Data Visualization with Python
+  issuer: Duke University via Coursera
+  date: 14 Jun 2025
+  id: CKZRZTR64PYP
+  pdf: assets/certificates/data-visualization-with-python.pdf
+  verify: https://coursera.org/verify/CKZRZTR64PYP
+- title: How to write a research paper
+  issuer: Higher Education Commission, Pakistan via Coursera
+  date: 27 Mar 2025
+  id: 0VITHKUFXX4E
+  pdf: assets/certificates/how-to-write-a-research-paper.pdf
+  verify: https://coursera.org/verify/0VITHKUFXX4E
+- title: Understanding Research Methods
+  issuer: SOAS University of London via Coursera
+  date: 6 Nov 2023
+  id: TQCLRZV6NCVW
+  pdf: assets/certificates/understanding-research-methods.pdf
+  verify: https://coursera.org/verify/TQCLRZV6NCVW
+- title: Access Bioinformatics Databases with Biopython
+  issuer: Coursera guided project
+  date: 14 Jun 2025
+  id: 9APZR9NXU2II
+  pdf: assets/certificates/access-bioinformatics-databases-with-biopython.pdf
+  verify: https://coursera.org/verify/9APZR9NXU2II
+- title: 'Python for Data Analysis: Pandas & NumPy'
+  issuer: Coursera guided project
+  date: 20 Jun 2025
+  id: 7LXVOKKYXST6
+  pdf: assets/certificates/python-for-data-analysis-pandas-numpy.pdf
+  verify: https://coursera.org/verify/7LXVOKKYXST6

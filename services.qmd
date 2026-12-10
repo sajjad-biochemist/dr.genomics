@@ -1,0 +1,22 @@
+---
+pagetitle: "Our Services – Bioinformatics, Biostatistics, ML, SPSS, Power BI & More | Dr. Genomics"
+description: "Complete service catalogue of Dr. Genomics, biostatistics, survey analysis, machine learning, R, SPSS, Power BI, MEAL, research support and tutoring."
+---
+
+```{r setup}
+source("R/helpers.R")
+services <- read_yaml("data/services.yml")
+```
+
+# Our Services – Complete Service Catalogue
+
+Ten specialist categories across life sciences and data science. Add or edit services in `data/services.yml`.
+
+```{r nav, results='asis'}
+cat("<nav class='svc-nav' aria-label='Service categories'>", paste0(vapply(services, function(s)
+  sprintf("<a href='#%s'><i class='bi %s'></i> %s</a>", s$id, s$icon, e(s$title)), character(1)), collapse=""), "</nav>")
+```
+
+```{r cards, results='asis'}
+for (s in services) service_card(s)
+```

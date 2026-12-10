@@ -1,0 +1,55 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Dr. Genomic"
+  site-url: "https://YOUR-USERNAME.github.io/YOUR-REPO"   # TODO: replace
+  description: "Dr. Genomic, powered by GenomeX Learning: bioinformatics, genomics, biostatistics, machine learning and data analytics services."
+  favicon: assets/img/logo.svg
+  open-graph:
+    image: assets/img/og-image.png
+    locale: en_US
+    site-name: "Dr. Genomic | GenomeX Learning"
+  twitter-card:
+    image: assets/img/og-image.png
+  navbar:
+    logo: assets/img/logo.svg
+    title: "DR. GENOMIC"
+    background: "#0a1f3d"
+    foreground: "#ffffff"
+    pinned: true
+    collapse-below: lg
+    right:
+      - text: "Introduction"
+        href: index.qmd
+      - text: "About Me"
+        menu:
+          - text: "Sajjad Ali – Biography"
+            href: about.qmd
+          - text: "Portfolio & Projects"
+            href: portfolio.qmd
+          - text: "Our Team"
+            href: team.qmd
+      - text: "Our Services"
+        href: services.qmd
+      - text: "Contact"
+        href: contact.qmd
+  page-footer:
+    center: "© Dr. Genomic · GenomeX Learning · Science · Data · Research"
+
+format:
+  html:
+    theme: cosmo
+    css: assets/styles.css
+    include-after-body: assets/main.html
+    smooth-scroll: true
+    toc: false
+    title-block-style: none
+    lang: en
+    code-fold: true
+    keywords: "bioinformatics, genomics, NGS, biostatistics, R programming, SPSS, machine learning, Power BI, MEAL, research support"
+
+execute:
+  echo: false
+  warning: false

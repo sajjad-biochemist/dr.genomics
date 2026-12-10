@@ -1,0 +1,65 @@
+- id: bioinformatics
+  icon: bi-bezier2
+  title: Bioinformatics and Genomics
+  intro: We provide computational biology and genomic data analysis services for researchers, laboratories, students, and research organizations.
+  services: [Next-Generation Sequencing (NGS) data analysis, Whole Genome Sequencing (WGS) analysis, Whole Exome Sequencing (WES) analysis, RNA sequencing (RNA-seq) analysis, Metatranscriptomics analysis, DNA and RNA sequence analysis, Reference genome indexing and preparation, Read quality assessment and quality control, Sequence alignment and mapping, BAM/SAM processing and sorting, Variant calling and filtering, SNP and INDEL identification, Genetic variant annotation, Variant prioritization and interpretation, Differential gene expression analysis, Gene Ontology (GO) enrichment, KEGG pathway analysis, Functional annotation, Phylogenetic analysis, Genomic data visualization]
+  tools: [FastQC, MultiQC, Fastp, BWA, Bowtie2, SAMtools, Picard, GATK, ANNOVAR, SnpEff, STAR, HISAT2, featureCounts, DESeq2, edgeR, Trinity, R, Python]
+  deliverables: Reproducible analysis scripts, processed datasets, annotated results, quality reports, figures, and scientific interpretation.
+- id: biostatistics
+  icon: bi-activity
+  title: Biostatistics and Clinical Research Data Analysis
+  intro: We provide statistical analysis for clinical studies, medical research, public health projects, biomedical experiments, and academic research.
+  services: [Descriptive statistics, Inferential statistics, Normality testing, Hypothesis testing, Independent and paired t-tests, ANOVA and repeated-measures ANOVA, Chi-square and Fisher's exact tests, Correlation analysis, Linear regression, Logistic regression, Multiple regression, Survival analysis, Kaplan–Meier analysis, Cox proportional hazards regression, Non-parametric statistical tests, Diagnostic accuracy analysis, Sensitivity and specificity, ROC curve and AUC analysis, Sample size and power calculations, Clinical and epidemiological data analysis]
+  tools: [R, RStudio, SPSS, Excel, Python]
+  deliverables: Statistical analysis reports, tables, publication-quality graphs, interpreted results, and reproducible scripts.
+- id: survey-market
+  icon: bi-clipboard-data
+  title: Survey and Market Research Data Analysis
+  intro: We help organizations, researchers, students, and businesses transform survey responses into actionable findings.
+  services: [Questionnaire data cleaning and preparation, Survey data coding and recoding, Missing value analysis, Descriptive survey statistics, Frequency and percentage analysis, Cross-tabulation, Chi-square analysis, Likert scale analysis, Reliability analysis (Cronbach's alpha), Exploratory factor analysis, Confirmatory factor analysis, Correlation and regression, Market research analysis, Customer satisfaction analysis, Consumer behaviour analysis, Research findings and interpretation]
+  tools: [SPSS, R, Python, Excel]
+  deliverables: Clean datasets, statistical tables, graphs, findings, and research reports.
+- id: machine-learning
+  icon: bi-cpu
+  title: Machine Learning and Artificial Intelligence
+  intro: We develop data-driven machine learning solutions for biological, genomic, clinical, and general research datasets.
+  services: [Predictive modelling, Classification models, Regression models, Supervised machine learning, Unsupervised machine learning, Clustering analysis, Feature selection and engineering, Model training and testing, Hyperparameter optimization, Cross-validation, Model performance evaluation, Confusion matrix analysis, ROC-AUC evaluation, Random Forest, Decision Trees, Support Vector Machines, Logistic Regression, Gradient boosting methods, Genomic data classification, Clinical risk prediction research]
+  tools: [Python, Scikit-learn, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook]
+  deliverables: Trained models, Python scripts, performance metrics, visualizations, and technical reports.
+- id: r-programming
+  icon: bi-code-slash
+  title: R Programming and Statistical Solutions
+  intro: Specialized R programming services for scientific research, statistical analysis, and data science.
+  services: [R data cleaning and preprocessing, Data transformation and manipulation, Statistical analysis, Data visualization using ggplot2, Advanced statistical modelling, Regression and correlation analysis, Time-series analysis and forecasting, Geospatial analysis using sf, Reproducible research workflows, Automated data processing, R Markdown reports, Quarto reports and websites, Statistical programming and debugging, Publication-ready scientific graphs]
+  tools: [R, RStudio, tidyverse, ggplot2, dplyr, tidyr, sf, geobr, other R packages]
+- id: spss
+  icon: bi-calculator
+  title: SPSS Statistical Analysis
+  intro: Professional SPSS support for biomedical, social science, clinical, educational, and market research.
+  services: [Data entry and data cleaning, Variable coding and labelling, Descriptive statistics, Independent and paired sample tests, ANOVA and ANCOVA, Chi-square tests, Correlation analysis, Regression analysis, Reliability analysis, Factor analysis, Non-parametric testing, Statistical interpretation, APA-style statistical reporting]
+  tools: [SPSS]
+- id: power-bi
+  icon: bi-bar-chart-line
+  title: Power BI, Excel and Business Intelligence
+  intro: We create professional data dashboards and reporting systems to support organizational and business decision-making.
+  services: [Interactive Power BI dashboards, Excel dashboards, Data visualization, Data cleaning and transformation, Power Query, DAX calculations, KPI monitoring, Automated reporting, Business performance analysis, Sales and financial reporting, Inventory and operational dashboards, Data integration and reporting]
+  tools: [Microsoft Excel, Power BI, Power Query, DAX, SQL]
+- id: meal
+  icon: bi-globe-europe-africa
+  title: MEAL, Humanitarian and Survey Analytics
+  intro: Specialized data analytics for humanitarian organizations, NGOs, development programs, food security projects, and monitoring and evaluation teams.
+  services: ["Monitoring, Evaluation, Accountability and Learning (MEAL)", Food security analysis, Food Consumption Score (FCS), Reduced Coping Strategies Index (rCSI), Household Dietary Diversity Score (HDDS), Household Hunger Scale (HHS), Livelihood and vulnerability assessments, Comprehensive Food Security and Livelihood Assessment, KoboToolbox data processing, ODK data management, Survey data quality assurance, Indicator calculation and reporting, MEAL dashboards, Program monitoring and performance analysis, Geographic and regional data visualization]
+  tools: [Excel, R, SPSS, Power BI, KoboToolbox, ODK]
+- id: research-support
+  icon: bi-journal-text
+  title: Research, Academic and Scientific Support
+  intro: We provide research-oriented analytical and educational assistance across biological sciences, medical sciences, public health, and data science.
+  services: [Research proposal development, Research question formulation, Literature review assistance, Research methodology support, Thesis and dissertation support, Statistical methodology, Research data analysis, Results interpretation, Scientific tables and figures, Manuscript preparation assistance, Reference formatting, Research presentation development, Scientific report preparation, Research paper writing and editing]
+  note: All academic support emphasizes original work, proper referencing, transparency, and the client's own academic responsibility.
+- id: tutoring
+  icon: bi-mortarboard
+  title: Scientific Teaching and Online Tutoring
+  intro: GenomeX Learning also provides educational and tutoring services for students from school level to university level.
+  list_label: Subjects offered
+  services: [Biology, Chemistry, Biochemistry, Molecular Biology, Genetics, Bioinformatics, Immunology, Biostatistics, Medical Biochemistry, Research Methodology, Statistics, Python programming, R programming, SPSS, Data Analytics]
+  extra: "Target students: School, college, undergraduate, postgraduate, and research-level learners."

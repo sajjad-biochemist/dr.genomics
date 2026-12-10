@@ -1,0 +1,12 @@
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+  var f=document.getElementById("inquiry-form");
+  if(!f)return;
+  f.addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var d=new FormData(f);
+    var body="Name: "+d.get("name")+"\nEmail: "+d.get("email")+"\n\n"+d.get("message");
+    window.location.href="mailto:"+f.dataset.email+"?subject="+encodeURIComponent("Inquiry: "+d.get("topic"))+"&body="+encodeURIComponent(body);
+  });
+});
+</script>

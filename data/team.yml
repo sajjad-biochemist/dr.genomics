@@ -1,0 +1,23 @@
+# Team members. Edit freely: change photo, role, bio. Add a new "- name:" block to add a person.
+# Replace the photo by putting a new image in assets/img/ and changing the "photo" path.
+- name: Sajjad Ali
+  role: Founder & CEO
+  photo: assets/img/sajjad-ali.jpg
+  bio: Biochemist, molecular biology researcher and data analytics specialist. See the full biography on the About page.
+- name: Sultan Sikander
+  role: MD
+  note: Managing Director (to be confirmed)
+  photo: assets/img/sultan-sikander.jpg
+  bio: Profile to be added.
+- name: Dr. Muhammad Bilal
+  role: Senior Manager
+  photo: assets/img/muhammad-bilal.jpg
+  bio: Profile to be added.
+- name: Bakhti Alam
+  role: Scientific Officer
+  photo: assets/img/bakhti-alam.jpg
+  bio: Profile to be added.
+- name: Hazrat Maaz
+  role: Scientific Officer
+  photo: assets/img/hazrat-maaz.jpg
+  bio: Profile to be added.

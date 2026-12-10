@@ -1,0 +1,19 @@
+---
+pagetitle: "Portfolio & Projects | Dr. Genomics"
+description: "Selected project experience in genomics, metatranscriptomics, humanitarian analytics, geospatial data science and business intelligence."
+---
+
+```{r setup}
+source("R/helpers.R")
+projects <- read_yaml("data/portfolio.yml")
+```
+
+# Portfolio & Project Experience
+
+Presented as genuine project experience. No client testimonials, statistics or publication claims are made; verified outcomes can be added in `data/portfolio.yml`.
+
+```{r cards, results='asis'}
+cat("<div class='grid'>")
+for (p in projects) project_card(p)
+cat("</div>")
+```

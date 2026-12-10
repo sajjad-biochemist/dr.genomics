@@ -1,0 +1,33 @@
+---
+pagetitle: "Contact Dr. Genomics"
+description: "Contact Sajjad Ali, Founder & CEO of Dr. Genomics, by email or WhatsApp for research and data analytics projects."
+---
+
+```{r setup}
+source("R/helpers.R")
+```
+
+# Contact Dr. Genomic
+
+**Dr. Genomics** – Let's collaborate on your next research or data analytics project.
+
+::: {.grid}
+<div class="card2"><h3>Sajjad Ali</h3><p>Founder & CEO</p>
+<p><i class="bi bi-telephone"></i> <a href="tel:+923410163404">+92 341 0163404</a></p>
+<p><i class="bi bi-envelope"></i> <a href="mailto:`r site$email`">`r site$email`</a><br><i class="bi bi-envelope-at"></i> <a href="mailto:`r site$email_secondary`">`r site$email_secondary`</a></p>
+<a class="btn btn-teal" href="mailto:`r site$email`?subject=Inquiry"><i class="bi bi-envelope"></i> Email us</a>
+<a class="btn btn-teal" href="https://wa.me/923410163404" target="_blank" rel="noopener"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+<h3>Professional links</h3>
+```{r social, results='asis'}
+social_links()
+```
+</div>
+<div class="card2"><h3>Send an inquiry</h3>
+<form class="contact" id="inquiry-form" data-email="`r site$email`">
+<label for="name">Name</label><input id="name" name="name" required>
+<label for="email">Your email</label><input id="email" name="email" type="email" required>
+<label for="topic">Service of interest</label><select id="topic" name="topic"><option>General inquiry</option><option>Bioinformatics and Genomics</option><option>Biostatistics</option><option>Survey and Market Research</option><option>Machine Learning and AI</option><option>R Programming</option><option>SPSS</option><option>Power BI and Excel</option><option>MEAL and Humanitarian Analytics</option><option>Research Support</option><option>Tutoring</option></select>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+<button class="btn btn-teal" type="submit">Send via email</button>
+<p><small>This opens your email app. For a hosted form, connect Formspree or Web3Forms (see README).</small></p></form></div>
+:::

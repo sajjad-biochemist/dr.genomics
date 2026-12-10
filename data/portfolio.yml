@@ -1,0 +1,32 @@
+- title: Molecular Investigation of Genetic Skeletal Disorders
+  category: Genetics & Molecular Biology
+  icon: bi-virus
+  points: [Research involving polydactyly and syndactyly, Molecular investigation of genetic skeletal disorders, Research experience at Hazara University]
+- title: NGS and Genomic Data Analysis
+  category: Bioinformatics
+  icon: bi-bezier2
+  points: [Sequencing data processing, Genome alignment and variant calling workflows, Genomic annotation and downstream analysis]
+- title: Metatranscriptomics Data Analysis
+  category: Computational Biology
+  icon: bi-diagram-3
+  points: [High-altitude versus lower-altitude comparisons, Gene expression and TPM analysis, Taxonomic composition and CAZy and COG analysis, Scientific visualization using R]
+  tools: [R]
+- title: Comprehensive Food Security and Livelihood Assessment
+  category: Humanitarian Data Analytics
+  icon: bi-globe-europe-africa
+  points: [WFP collaboration with Bureau of Statistics Khyber Pakhtunkhwa and University of Peshawar, Data collection and team leadership, Food security and livelihood assessment experience]
+- title: Primate Biodiversity and Forest Loss Analysis
+  category: Geospatial Data Science
+  icon: bi-map
+  points: [IUCN primate range and municipality analysis, Forest loss and biodiversity relationships, Spatial analysis using R and geospatial datasets]
+  tools: [R]
+- title: Scientific Research Data Cleaning
+  category: Research Data Management
+  icon: bi-table
+  points: [Cleaning experimental research datasets, Data standardization and validation, Reproducible base R scripts, Structured CSV outputs]
+  tools: [R, CSV]
+- title: Business Intelligence and Dashboard Development
+  category: Data Analytics
+  icon: bi-bar-chart-line
+  points: [Excel and Power BI reporting, Data transformation and visualization, Business and organizational reporting solutions]
+  tools: [Excel, Power BI]
